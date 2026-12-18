@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ofertas de trabajo</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--card:light-dark(#fff,#20252a);--ink:light-dark(#111417,#f1f3f5);--mut:light-dark(#4c555d,#a9b3bb);--line:light-dark(#c3cbd2,#343b42);--red:light-dark(#c81e13,#ff6a5e);--track:light-dark(#e4e8eb,#343b42)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{padding-top:clamp(24px,4vw,48px)}
+h1{font:600 clamp(32px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 8px;letter-spacing:-.02em}
+header p{margin:0 0 20px;color:var(--mut)}
+.tools{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+input,select,button{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 12px;width:100%}
+button{cursor:pointer;width:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin:6px 0 12px}
+.bar output{font-weight:600}
+.cols,summary{display:grid;grid-template-columns:2.4fr 1.4fr 1.7fr 1.8fr 1fr 20px;gap:16px;align-items:start}
+.cols{padding:0 18px 6px}
+.cols button{background:none;border:0;padding:0;text-align:left;font-size:14px;font-weight:600;color:var(--mut)}
+.cols button[aria-sort]:not([aria-sort=none]){color:var(--red)}
+details{background:var(--card);border-radius:8px;margin-bottom:8px}
+summary{list-style:none;cursor:pointer;padding:14px 18px;border-radius:8px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}
+details[open] summary::after{content:"–"}.pay b{white-space:nowrap}
+h2{font:600 18px/1.25 "Inter Tight",Inter,sans-serif;margin:0}
+small{display:block;font-size:14px;color:var(--mut)}
+.pay b{font-variant-numeric:tabular-nums}
+.pay i{display:block;height:6px;border-radius:3px;background:var(--track);margin-top:7px;position:relative}
+.pay i u{position:absolute;inset-block:0;background:var(--red);border-radius:3px;min-width:6px}
+.more{padding:4px 18px 18px;display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;border-top:1px solid var(--line);margin-top:2px;padding-top:14px}
+dl{margin:0}dt{font-size:14px;color:var(--mut)}dd{margin:0 0 10px;overflow-wrap:anywhere}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--red);color:light-dark(#fff,#16191c);font-weight:600;text-decoration:none}
+.empty{background:var(--card);padding:28px;border-radius:8px}
+footer{padding-block:20px 48px;color:var(--mut);font-size:14px}footer a{color:inherit}
+@media(max-width:900px){.tools{grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}.cols{display:none}summary{grid-template-columns:1fr 1fr 20px;gap:10px 14px}summary>div:first-child{grid-column:1/3;grid-row:1}summary>div:nth-child(even){grid-column:1}summary>div:nth-child(3),summary>div:nth-child(5){grid-column:2}summary::after{grid-column:3;grid-row:1}.more{grid-template-columns:1fr;gap:0}}
+</style></head><body>
+<header><h1>Ofertas de trabajo</h1><p id="sub">Cargando las ofertas…</p>
+<div class="tools">
+<label>Buscar<input id="q" type="search" placeholder="Empresa, tarea, requisito…"></label>
+<label>Ordenar por<select id="ord"><option value="publicada-1">Más recientes</option><option value="publicada1">Más antiguas</option><option value="sueldo-1">Mayor sueldo</option><option value="sueldo1">Menor sueldo</option><option value="zona1">Localización</option><option value="empresa1">Empresa</option><option value="horario1">Horario</option></select></label>
+<label>Localización<select id="zona"><option value="">Todas</option></select></label>
+<label>Modalidad<select id="mod"><option value="">Todas</option></select></label>
+<label>Sueldo mínimo<select id="min"><option value="0">Cualquiera</option><option>18000</option><option>20000</option><option>22000</option><option>25000</option><option>28000</option></select></label>
+</div>
+<div class="chips" id="cat" role="group" aria-label="Tipo de trabajo"></div></header>
+<main><div class="bar"><output id="n"></output><span><button id="all">Abrir todas</button> <button id="reset">Quitar filtros</button></span></div>
+<div class="cols" id="cols"></div><div id="list"></div></main>
+<footer><p>Sueldos en euros brutos al año, según el anuncio. La fecha de publicación es aproximada, y en algunas ofertas es la de la última vez que se volvieron a publicar.</p><p>Datos para otras aplicaciones: <a href="ofertas.json">ofertas.json</a>. <span id="upd"></span></p></footer>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),eur=n=>n.toLocaleString('es-ES',{useGrouping:'always'})+' €',norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const day=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d)},fecha=s=>day(s).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'});
+const hace=s=>{const n=new Date(),d=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-day(s))/864e5);return d<=0?'Hoy':d==1?'Ayer':`Hace ${d} días`};
+const pay=o=>{const a=o.sueldo_min,b=o.sueldo_max;return a&&b?(a==b?eur(a):`${a.toLocaleString('es-ES',{useGrouping:'always'})} - ${eur(b)}`):a?'Desde '+eur(a):b?'Hasta '+eur(b):'No publicado'};
+const LO=8000,HI=36000,pc=n=>(n-LO)/(HI-LO)*100;
+const barra=o=>{const a=o.sueldo_min??o.sueldo_max,b=o.sueldo_max??o.sueldo_min;return a?`<i aria-hidden="true"><u style="left:${Math.min(pc(a),97)}%;width:${pc(b)-pc(a)}%"></u></i>`:''};
+const key={publicada:o=>o.publicada,sueldo:o=>o.sueldo_max??o.sueldo_min,zona:o=>norm(o.zona),empresa:o=>norm(o.empresa),horario:o=>/revisar|no indica/i.test(o.horario||'')?null:o.horario&&norm(o.horario)};
+const COL=[['empresa','Empresa y puesto'],['zona','Localización'],['sueldo','Sueldo'],['horario','Horario'],['publicada','Publicada']];
+let D=[],cat='';
+const row=(t,v)=>v?`<dt>${t}</dt><dd>${esc(v)}</dd>`:'';
+const draw=()=>{
+ const [,k,dir]=$('ord').value.match(/(\D+?)(-?1)$/),q=norm($('q').value).split(/\s+/).filter(Boolean),min=+$('min').value;
+ const L=D.filter(o=>(!cat||o.categoria==cat)&&(!$('zona').value||o.zona==$('zona').value)&&(!$('mod').value||o.modalidad==$('mod').value)&&(!min||(o.sueldo_max??o.sueldo_min??0)>=min)&&q.every(w=>o._t.includes(w)));
+ L.sort((a,b)=>{const x=key[k](a),y=key[k](b);if(x==null||y==null)return(x==null)-(y==null)||a.id-b.id;return(x<y?-1:x>y?1:0)*dir||a.id-b.id});
+ $('n').textContent=L.length==1?'1 oferta':L.length+' ofertas';$('all').textContent='Abrir todas';
+ $('cols').innerHTML=COL.map(([c,t])=>`<button data-c="${c}" aria-sort="${c==k?(dir>0?'ascending':'descending'):'none'}">${t}${c==k?(dir>0?' ↑':' ↓'):''}</button>`).join('');
+ $('list').innerHTML=L.map(o=>`<details><summary><div><h2>${esc(o.empresa)}</h2>${esc(o.puesto)}</div><div>${esc(o.zona)}<small>${esc(o.modalidad)}</small></div><div class="pay"><b>${pay(o)}</b>${barra(o)}</div><div>${esc(o.horario||'No indica')}</div><div>${o.publicada?hace(o.publicada)+`<small>${fecha(o.publicada)}</small>`:'Sin fecha'}</div></summary><div class="more"><dl>${row('Qué hay que hacer',o.tareas)}${row('Requisitos',o.requisitos)}${row('Notas',o.notas)}</dl><dl>${row('Tipo de trabajo',o.categoria)}${row('Contrato',o.contrato)}${row('Estado',o.estado+' el '+fecha(o.enviada))}${o.url?`<dt>Anuncio en ${esc(o.portal)}</dt><dd><a class="go" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Ver la oferta</a></dd>`:row('Anuncio','Falta el enlace ('+o.portal+')')}</dl></div></details>`).join('')||'<p class="empty">No hay ofertas con esos filtros. Prueba a quitar alguno.</p>';
+};
+const chips=()=>{const C=[...new Set(D.map(o=>o.categoria))];$('cat').innerHTML=['',...C].map(c=>`<button data-k="${esc(c)}" aria-pressed="${c==cat}">${esc(c||'Todas')} (${c?D.filter(o=>o.categoria==c).length:D.length})</button>`).join('')};
+const opts=(id,f)=>$(id).insertAdjacentHTML('beforeend',[...new Set(D.map(f))].sort((a,b)=>a.localeCompare(b,'es')).map(v=>`<option>${esc(v)}</option>`).join(''));
+for(const o of $('min').options)if(+o.value){o.value=o.text;o.text='Desde '+eur(+o.value)}
+['q','ord','zona','mod','min'].forEach(i=>$(i).addEventListener('input',draw));
+$('cat').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.k;chips();draw()}};
+$('cols').onclick=e=>{const c=e.target.dataset.c;if(!c)return;const s=$('ord'),desc=c=='sueldo'||c=='publicada',v=[c+(desc?'-1':'1'),c+(desc?'1':'-1')],n=s.value==v[0]?v[1]:v[0];if(![...s.options].some(o=>o.value==n))s.add(new Option(COL.find(x=>x[0]==c)[1]+' (Z-A)',n));s.value=n;draw()};
+$('all').onclick=()=>{const d=[...document.querySelectorAll('details')],op=d.some(x=>!x.open);d.forEach(x=>x.open=op);$('all').textContent=op?'Cerrar todas':'Abrir todas'};
+$('reset').onclick=()=>{$('q').value=$('zona').value=$('mod').value='';$('min').value='0';cat='';chips();draw()};
+fetch('ofertas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j.ofertas;D.forEach(o=>o._t=norm(Object.values(o).join(' ')));opts('zona',o=>o.zona);opts('mod',o=>o.modalidad);
+ const s=D.filter(o=>o.sueldo_min||o.sueldo_max).length,r=D.filter(o=>o.modalidad!='Presencial').length;$('sub').textContent=`${D.length} ofertas: ${s} publican el sueldo y ${r} son en remoto o híbridas.`;$('upd').textContent='Actualizado el '+fecha(j.actualizado)+'.';chips();draw()}).catch(()=>{$('sub').textContent='No se han podido cargar las ofertas. Recarga la página.'});
+}</script></body></html>
