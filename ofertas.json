@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "moneda": "EUR brutos al año",
  "ofertas": [
   {
@@ -21,6 +21,7 @@
    "publicada": "2026-12-18",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "No tengo experiencia con ServiceNow ni Jira, solo con Linux. Puedo conversar en inglés. Sueldo: 22.000-25.000 €.",
    "notas": "Visita a la oficina 1 vez al mes aprox"
   },
   {
@@ -42,6 +43,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo coche propio e inglés intermedio, que no uso a diario. Sueldo: desde 24.000 €. En la carta dije que no he administrado Active Directory ni Exchange.",
    "notas": "A veces en Illa Diagonal y Esplugues"
   },
   {
@@ -63,6 +65,7 @@
    "publicada": "2026-12-09",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Contesté que no a SCCM, a los sistemas de tickets y a 2 años en Windows y Linux, porque mi Linux es a nivel particular. Inglés de conversación. Sueldo: 19.000-21.000 €.",
    "notas": null
   },
   {
@@ -84,6 +87,7 @@
    "publicada": "2026-12-14",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no he dado soporte a Mac en empresas.",
    "notas": "Incorporación lo antes posible"
   },
   {
@@ -105,6 +109,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 4 años de soporte y nivel intermedio de Microsoft 365. Contesté que no a UniFi, Windows Server, sistemas de tickets, ciberseguridad y copias de seguridad.",
    "notas": "Visitas a clientes en Barcelona"
   },
   {
@@ -126,6 +131,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 25 años de soporte. En web, la gestión de la web de un negocio y mis proyectos. En la carta dije que no he trabajado en un call center.",
    "notas": "100 % teletrabajo"
   },
   {
@@ -147,6 +153,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Estoy localizable 24/7. Tengo más de 3 años como técnico, más de 2 de soporte remoto, carnet vigente y cursos con certificado.",
    "notas": "Las guardias se atienden en remoto"
   },
   {
@@ -168,6 +175,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Busco jornada completa. No tengo experiencia con sistemas de tickets. Sueldo: 18.000-21.000 €.",
    "notas": "El sueldo publicado incluye la media jornada; preguntar el de jornada completa"
   },
   {
@@ -189,6 +197,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Me interesa desde 18.000 € y me encaja el horario. Tengo carnet y coche, y menos de 1 año como técnico de campo.",
    "notas": "Vehículo de empresa"
   },
   {
@@ -210,6 +219,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Puedo hacer todos los turnos e incorporarme de inmediato. Acepto el salario mínimo.",
    "notas": "El anuncio habla de salario mínimo aunque publica 18.000 €"
   },
   {
@@ -231,6 +241,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo disponibilidad total de turnos y nivel intermedio de Linux. No tengo experiencia con sistemas de tickets.",
    "notas": null
   },
   {
@@ -252,6 +263,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "No tengo FP. Puedo viajar, con limitaciones puntuales. Tengo carnet B.",
    "notas": "A veces hay que dormir fuera"
   },
   {
@@ -273,6 +285,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 1 año de experiencia y nivel intermedio de Microsoft 365. Puedo trabajar presencialmente. Sueldo: en torno a 25.000 €.",
    "notas": null
   },
   {
@@ -294,6 +307,7 @@
    "publicada": "2026-12-09",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Acepto los turnos rotativos y desplazarme a las dos sedes.",
    "notas": "También festivos; 16 días de cobertura y bolsa de 150 h al año"
   },
   {
@@ -315,6 +329,7 @@
    "publicada": "2026-12-18",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 1 año de experiencia. El catalán es mi lengua materna. Sueldo: 22.000-24.000 €.",
    "notas": null
   },
   {
@@ -336,6 +351,7 @@
    "publicada": "2026-12-03",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Puedo incorporarme de inmediato. Sueldo: 22.000-26.000 €. En la carta dije que no tengo FP de informática.",
    "notas": null
   },
   {
@@ -357,6 +373,7 @@
    "publicada": "2026-12-11",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Puedo incorporarme de inmediato. Sueldo: 22.000-26.000 €.",
    "notas": null
   },
   {
@@ -378,6 +395,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 3 años de experiencia, vehículo propio e inglés intermedio.",
    "notas": null
   },
   {
@@ -399,6 +417,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo catalán avanzado o nativo. En la carta dije que no he usado MDM ni sistemas de tickets.",
    "notas": "El anuncio menciona a los equipos de la UIC"
   },
   {
@@ -420,6 +439,7 @@
    "publicada": "2026-12-14",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 3 años de soporte. No tengo experiencia con MDM ni con altas de empleados.",
    "notas": "Posible teletrabajo parcial"
   },
   {
@@ -441,6 +461,7 @@
    "publicada": "2026-12-18",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no hablo francés ni he usado EDI.",
    "notas": "Filial de un grupo francés de gran consumo"
   },
   {
@@ -462,6 +483,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Contesté en catalán. No tengo grado medio, pero sí Bachillerato y el C1 de catalán. Trabajo actualmente y me va bien el horario.",
    "notas": "Formación incluida"
   },
   {
@@ -483,6 +505,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no vengo del sector del transporte.",
    "notas": "Empresa familiar de transporte"
   },
   {
@@ -504,6 +527,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Soy catalanohablante nativo. No tengo conocimientos de electricidad ni de lampistería.",
    "notas": null
   },
   {
@@ -525,6 +549,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo experiencia acreditada de más de 2 años en puestos similares. No tengo experiencia en residuos.",
    "notas": "En un polígono"
   },
   {
@@ -546,6 +571,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 1 año de experiencia y catalán completo. No tengo experiencia en fincas ni con el programa TAAF.",
    "notas": null
   },
   {
@@ -567,6 +593,7 @@
    "publicada": "2026-12-18",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 3 años de experiencia y me adapto al horario. Vivo en Barcelona, soy catalanohablante nativo y puedo incorporarme de inmediato.",
    "notas": "Empresa química en Bon Pastor, cerca de La Maquinista"
   },
   {
@@ -588,6 +615,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "No tengo experiencia en comunidades, pero sí en documentación, cobros, contabilidad y atención al público.",
    "notas": "Proyecto para la Agència de l'Habitatge"
   },
   {
@@ -609,6 +637,7 @@
    "publicada": "2026-12-18",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 2 años de experiencia y nivel intermedio de ofimática. Vivo en Barcelona. No tengo experiencia en prevención.",
    "notas": "12 pagas"
   },
   {
@@ -630,6 +659,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Puedo incorporarme de inmediato. Soy catalanohablante nativo y tengo más de 3 años de experiencia. En la carta dije que no he usado SAP.",
    "notas": null
   },
   {
@@ -651,6 +681,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no he trabajado en una recepción de oficina.",
    "notas": "Nou Barris"
   },
   {
@@ -672,6 +703,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo experiencia en otros sectores y más de 2 años de compras y facturas. No tengo experiencia en prevención. En la carta dije que tengo inglés intermedio.",
    "notas": null
   },
   {
@@ -693,6 +725,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 3 años de experiencia. No tengo experiencia con ERP de cuadrantes.",
    "notas": "2 vacantes"
   },
   {
@@ -714,6 +747,7 @@
    "publicada": "2026-12-14",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no he usado SAP ni VIM.",
    "notas": null
   },
   {
@@ -735,6 +769,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 2 años de experiencia e inglés intermedio. No tengo experiencia con proveedores en inglés.",
    "notas": null
   },
   {
@@ -756,6 +791,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 2 años de experiencia en otros sectores, Bachillerato como titulación equivalente y Excel intermedio.",
    "notas": "Sector alimentación"
   },
   {
@@ -777,6 +813,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Soy catalanohablante nativo. No tengo problema con la asistencia a la oficina. Tengo más de 1 año de experiencia.",
    "notas": "Oficina: 3 mañanas y 1 tarde por semana"
   },
   {
@@ -798,6 +835,7 @@
    "publicada": "2026-12-16",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo experiencia como administrativo y conocimientos básicos de Excel. No tengo experiencia planificando rutas.",
    "notas": null
   },
   {
@@ -819,6 +857,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": true,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que no he trabajado en gestión inmobiliaria.",
    "notas": "3 días en un coworking del Eixample y 2 en casa"
   },
   {
@@ -840,6 +879,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo nivel medio de Excel, he usado ContaPlus y FactuCont, y soy catalanohablante nativo. No he usado SAP, Sage ni Navision. Sueldo: 20.000-24.000 €.",
    "notas": null
   },
   {
@@ -861,6 +901,7 @@
    "publicada": "2026-11-09",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario.",
    "notas": null
   },
   {
@@ -882,6 +923,7 @@
    "publicada": "2026-11-30",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Busco jornada completa y tengo Bachillerato. No tengo experiencia en conserjería, mantenimiento ni limpieza profesional.",
    "notas": null
   },
   {
@@ -903,6 +945,7 @@
    "publicada": "2026-12-17",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Tengo más de 2 años de atención al cliente. Puedo hacer todos los turnos y festivos, vivo en Barcelona y puedo empezar en enero.",
    "notas": "Más pluses; empieza en enero de 2027"
   },
   {
@@ -924,6 +967,7 @@
    "publicada": "2026-12-15",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-18",
+   "respuestas": "Sin cuestionario. En la carta dije que puedo trabajar fines de semana y festivos.",
    "notas": "1.221 € al mes x 14 pagas"
   },
   {
@@ -945,6 +989,7 @@
    "publicada": "2026-12-14",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": null,
    "notas": null
   },
   {
@@ -966,6 +1011,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "Puedo incorporarme de inmediato.",
    "notas": null
   },
   {
@@ -987,6 +1033,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": null,
    "notas": null
   },
   {
@@ -1008,6 +1055,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "No tengo los 3 años de experiencia ni el grado superior. Acepto turnos y guardias. Sueldo: 22.000-26.000 €.",
    "notas": null
   },
   {
@@ -1029,6 +1077,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "No tengo experiencia profesional en Linux. Acepto guardias.",
    "notas": null
   },
   {
@@ -1050,6 +1099,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "Tengo más de 5 años en administración, facturación y cierres. Sueldo: 12.000-13.000 € por 20 h a la semana.",
    "notas": "Sueldo por 20 h a la semana"
   },
   {
@@ -1071,6 +1121,7 @@
    "publicada": null,
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "No he usado Wazuh ni Zabbix.",
    "notas": null
   },
   {
@@ -1092,7 +1143,228 @@
    "publicada": "2026-12-09",
    "publicada_de_nuevo": false,
    "enviada": "2026-12-14",
+   "respuestas": "Tengo inglés intermedio.",
    "notas": "Cobra la parte proporcional de 16.000-18.000 €"
+  },
+  {
+   "id": 53,
+   "empresa": "Acronis",
+   "puesto": "IT Help Desk Technician",
+   "categoria": "Soporte informático",
+   "estado": "Por enviar",
+   "zona": "España",
+   "modalidad": "Remoto",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "No indica",
+   "contrato": "Jornada completa",
+   "tareas": "Soporte de 1.er y 2.º nivel a empleados, diagnóstico de hardware, software y redes, configuración de equipos, inventario y documentación",
+   "requisitos": "2-3 años de soporte, Windows, macOS, redes, Microsoft 365, inglés medio-alto",
+   "url": "https://acronis.wd502.myworkdayjobs.com/acronis_careers/job/spain---remote/it-help-desk-technician_r-101288",
+   "portal": "Web de la empresa",
+   "publicada": null,
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada hace más de 30 días. CV y solicitud en inglés. Viajes ocasionales"
+  },
+  {
+   "id": 54,
+   "empresa": "Tucuvi",
+   "puesto": "Customer Support & Operations Associate",
+   "categoria": "Soporte informático",
+   "estado": "Por enviar",
+   "zona": "España",
+   "modalidad": "Remoto",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "Flexible",
+   "contrato": "Indefinido, jornada completa",
+   "tareas": "Gestionar el buzón de soporte, resolver dudas de nivel 0/1, escalar incidencias, informes y base de conocimiento",
+   "requisitos": "Más de 2 años en soporte o atención al cliente, español e inglés fluidos, tickets, Notion, Slack y Google Workspace",
+   "url": "https://tucuvipeople.factorial.com/job_posting/customer-support-operations-associate-338241",
+   "portal": "Web de la empresa",
+   "publicada": "2026-12-10",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada sobre el 10/12/2026. Clientes: hospitales. No publica el sueldo"
+  },
+  {
+   "id": 55,
+   "empresa": "WeTravel",
+   "puesto": "Customer Support Representative",
+   "categoria": "Soporte informático",
+   "estado": "Descartada",
+   "zona": "España",
+   "modalidad": "Remoto",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "De 9 a 17 h. Los primeros 4-6 meses de lunes a viernes; después, de sábado a miércoles",
+   "contrato": "Temporal, como autónomo (B2B), jornada completa",
+   "tareas": "Atender a clientes por correo, chat y llamada, resolver incidencias y mejorar el centro de ayuda",
+   "requisitos": "Más de 1 año en atención al cliente, inglés C1, español fluido, Intercom, Zendesk o similar",
+   "url": "https://jobs.ashbyhq.com/wetravel/ec14e345-9c32-4455-9a6a-83d63d9f78a2",
+   "portal": "Web de la empresa",
+   "publicada": "2026-12-05",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada sobre el 05/12/2026. Paga 33.000-36.000 USD al año, sin descontar la cuota de autónomos ni los impuestos. Descartada: solo contratan como autónomo"
+  },
+  {
+   "id": 56,
+   "empresa": "Exoticca",
+   "puesto": "B2B Travel Advisor Support",
+   "categoria": "Conserje y atención al público",
+   "estado": "Por enviar",
+   "zona": "España",
+   "modalidad": "Remoto",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "Turnos rotativos de lunes a domingo; entrada entre las 9 y las 18 h",
+   "contrato": "Jornada completa",
+   "tareas": "Ayudar a agencias de viajes con reservas, precios y presupuestos, seguimiento de ventas y CRM",
+   "requisitos": "Inglés y español fluidos, experiencia en atención al cliente o ventas; piden conocer Amadeus",
+   "url": "https://apply.workable.com/exoticca/j/A1ED738DD1",
+   "portal": "Web de la empresa",
+   "publicada": "2026-12-02",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada sobre el 02/12/2026. No publica el sueldo"
+  },
+  {
+   "id": 57,
+   "empresa": "CAS TRAINING",
+   "puesto": "Ingeniero de sistemas e infraestructura",
+   "categoria": "Soporte informático",
+   "estado": "Por enviar",
+   "zona": "España",
+   "modalidad": "Remoto",
+   "sueldo_min": 24000,
+   "sueldo_max": 27000,
+   "horario": "Lunes a viernes, 8 h al día; guardias 24x7 una semana al mes",
+   "contrato": "Indefinido, jornada completa",
+   "tareas": "Soporte de infraestructura, PostgreSQL, redes, Windows Server, Linux, Active Directory y copias de seguridad",
+   "requisitos": "2 años en sistemas o soporte, titulación superior relacionada, PostgreSQL y MySQL, inglés",
+   "url": "https://www.tecnoempleo.com/ingeniero-sistemas-e-infraestructura-cas-training/postgresql-mysql/rf-6fd118aef2048381c74c",
+   "portal": "Tecnoempleo",
+   "publicada": "2026-12-18",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Actualizada el 18/12/2026. 179 inscritos. Ya hay otra solicitud a CAS Training (Windows/Linux)"
+  },
+  {
+   "id": 58,
+   "empresa": "Sosmatic (Poble Nou y Montcada)",
+   "puesto": "Técnico informático con inglés",
+   "categoria": "Soporte informático",
+   "estado": "Por enviar",
+   "zona": "Barcelona y Montcada i Reixac",
+   "modalidad": "Presencial",
+   "sueldo_min": 18000,
+   "sueldo_max": 21000,
+   "horario": "Jornada completa; 3 días en Montcada y 2 en Poble Nou",
+   "contrato": "Indefinido, jornada completa",
+   "tareas": "Incidencias de hardware y software, equipos de aulas, Windows, macOS y Linux, videollamadas y audiovisuales",
+   "requisitos": "1 año en soporte de nivel 1, grado medio o conocimientos equivalentes, buen inglés",
+   "url": "https://www.tecnoempleo.com/tecnico-informatico-con-ingles-presencial-sosmatic/ticketing-m365/rf-e032173a52e2439bad40",
+   "portal": "Tecnoempleo",
+   "publicada": "2026-12-17",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada el 17/12/2026. 83 inscritos. Hay otro anuncio igual del 14/12/2026; basta con uno"
+  },
+  {
+   "id": 59,
+   "empresa": "Aldamóvil",
+   "puesto": "Vendedor de tienda (coche y moto)",
+   "categoria": "Venta en tienda",
+   "estado": "Por enviar",
+   "zona": "Barberà del Vallès (C.C. Baricentro)",
+   "modalidad": "Presencial",
+   "sueldo_min": 21000,
+   "sueldo_max": 25000,
+   "horario": "Turnos rotativos de lunes a sábado",
+   "contrato": "Indefinido, jornada completa",
+   "tareas": "Asesorar y vender accesorios de coche y moto, caja, pedidos web y reposición",
+   "requisitos": "2 años de venta presencial, castellano y catalán",
+   "url": "https://jobtoday.com/es/trabajo/dependiente-a-de-tienda-9wEzlO",
+   "portal": "Job Today",
+   "publicada": "2026-12-04",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada el 04/12/2026. 2 vacantes. Más incentivos por ventas. La ficha también marca inglés avanzado"
+  },
+  {
+   "id": 60,
+   "empresa": "Outlet Motero Riders",
+   "puesto": "Dependiente de tienda",
+   "categoria": "Venta en tienda",
+   "estado": "Por enviar",
+   "zona": "L'Hospitalet de Llobregat",
+   "modalidad": "Presencial",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "Lunes a jueves 10-13:30 y 16:30-20; viernes 10-13 y 14:30-20; sábados 10-13:30 (horario de la tienda)",
+   "contrato": "Jornada completa",
+   "tareas": "Atención al cliente, caja, stock y pedidos de la web",
+   "requisitos": "No exigen experiencia; valoran comercio",
+   "url": "https://jobtoday.com/es/trabajo/dependiente-a-de-tienda-QK7dV2",
+   "portal": "Job Today",
+   "publicada": "2026-12-14",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada el 14/12/2026. Hasta 1.600 € al mes; no dice si son brutos"
+  },
+  {
+   "id": 61,
+   "empresa": "Electrorenover Store",
+   "puesto": "Dependiente de tienda de electrónica",
+   "categoria": "Venta en tienda",
+   "estado": "Por enviar",
+   "zona": "Barcelona",
+   "modalidad": "Presencial",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "Lunes a sábado",
+   "contrato": "Jornada completa",
+   "tareas": "Asesorar, valorar y comprar aparatos de segunda mano, prepararlos para la venta y crear contenido para redes",
+   "requisitos": "Conocimientos de hardware, software y móviles, redes sociales, experiencia en el puesto",
+   "url": "https://jobtoday.com/es/trabajo/dependiente-a-de-tienda-de-electronica-9wE0dg",
+   "portal": "Job Today",
+   "publicada": "2026-12-10",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada el 10/12/2026. Hasta 1.450 € al mes; no dice si son brutos. Incluye TikTok e Instagram"
+  },
+  {
+   "id": 62,
+   "empresa": "Ferretería de Rubí (sin nombre)",
+   "puesto": "Dependiente de ferretería",
+   "categoria": "Venta en tienda",
+   "estado": "Por enviar",
+   "zona": "Rubí",
+   "modalidad": "Presencial",
+   "sueldo_min": null,
+   "sueldo_max": null,
+   "horario": "Lunes a viernes, horario partido",
+   "contrato": "Jornada completa",
+   "tareas": "Asesorar a clientes, preparar pedidos, stock y almacén",
+   "requisitos": "Experiencia en el sector o similar, informática de usuario, albaranes o ERP, carnet",
+   "url": "https://jobtoday.com/es/trabajo/dependiente-a-de-tienda-V4DAxN",
+   "portal": "Job Today",
+   "publicada": "2026-12-16",
+   "publicada_de_nuevo": false,
+   "enviada": null,
+   "respuestas": null,
+   "notas": "Publicada sobre el 16/12/2026. No publica el sueldo"
   }
  ]
 }
