@@ -32,7 +32,7 @@ details[open] summary::after{content:"–"}.pay b{white-space:nowrap}
 h2{font:600 18px/1.25 "Inter Tight",Inter,sans-serif;margin:0}
 small{display:block;font-size:14px;color:var(--mut)}
 .pay b{font-variant-numeric:tabular-nums}
-.pay i{display:block;height:6px;border-radius:3px;background:var(--track);margin-top:7px;position:relative}
+.pay i{display:block;height:6px;border-radius:3px;background:var(--track);margin-top:7px;position:relative;overflow:hidden}
 .pay i u{position:absolute;inset-block:0;background:var(--red);border-radius:3px;min-width:6px}
 .more{padding:4px 18px 18px;display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;border-top:1px solid var(--line);margin-top:2px;padding-top:14px}
 dl{margin:0}dt{font-size:14px;color:var(--mut)}dd{margin:0 0 10px;overflow-wrap:anywhere}
@@ -47,7 +47,7 @@ footer{padding-block:20px 48px;color:var(--mut);font-size:14px}footer a{color:in
 <label>Ordenar por<select id="ord"><option value="publicada-1">Más recientes</option><option value="publicada1">Más antiguas</option><option value="sueldo-1">Mayor sueldo</option><option value="sueldo1">Menor sueldo</option><option value="zona1">Localización</option><option value="empresa1">Empresa</option><option value="horario1">Horario</option></select></label>
 <label>Localización<select id="zona"><option value="">Todas</option></select></label>
 <label>Modalidad<select id="mod"><option value="">Todas</option></select></label>
-<label>Sueldo mínimo<select id="min"><option value="0">Cualquiera</option><option>18000</option><option>20000</option><option>22000</option><option>25000</option><option>28000</option></select></label>
+<label>Sueldo mínimo<select id="min"><option value="0">Cualquiera</option><option>18000</option><option>20000</option><option>22000</option><option>25000</option><option>28000</option><option>30000</option><option>35000</option><option>45000</option><option>60000</option></select></label>
 </div>
 <div class="chips" id="cat" role="group" aria-label="Tipo de trabajo"></div></header>
 <main><div class="bar"><output id="n"></output><span><button id="all">Abrir todas</button> <button id="reset">Quitar filtros</button></span></div>
@@ -58,8 +58,8 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const day=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d)},fecha=s=>day(s).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'});
 const hace=s=>{const n=new Date(),d=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-day(s))/864e5);return d<=0?'Hoy':d==1?'Ayer':`Hace ${d} días`};
 const pay=o=>{const a=o.sueldo_min,b=o.sueldo_max;return a&&b?(a==b?eur(a):`${a.toLocaleString('es-ES',{useGrouping:'always'})} - ${eur(b)}`):a?'Desde '+eur(a):b?'Hasta '+eur(b):'No publicado'};
-const LO=8000,HI=36000,pc=n=>(n-LO)/(HI-LO)*100;
-const barra=o=>{const a=o.sueldo_min??o.sueldo_max,b=o.sueldo_max??o.sueldo_min;return a?`<i aria-hidden="true"><u style="left:${Math.min(pc(a),97)}%;width:${pc(b)-pc(a)}%"></u></i>`:''};
+let LO=8000,HI=36000;const pc=n=>Math.max(0,Math.min(100,(n-LO)/(HI-LO)*100));
+const barra=o=>{const a=o.sueldo_min??o.sueldo_max,b=o.sueldo_max??o.sueldo_min;return a?`<i aria-hidden="true"><u style="left:${Math.min(pc(a),97)}%;width:${Math.max(0,pc(b)-pc(a))}%"></u></i>`:''};
 const key={publicada:o=>o.publicada,sueldo:o=>o.sueldo_max??o.sueldo_min,zona:o=>norm(o.zona),empresa:o=>norm(o.empresa),horario:o=>/revisar|no indica/i.test(o.horario||'')?null:o.horario&&norm(o.horario)};
 const COL=[['empresa','Empresa y puesto'],['zona','Localización'],['sueldo','Sueldo'],['horario','Horario'],['publicada','Publicada']];
 let D=[],cat='';
@@ -80,6 +80,6 @@ $('cat').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.k;ch
 $('cols').onclick=e=>{const c=e.target.dataset.c;if(!c)return;const s=$('ord'),desc=c=='sueldo'||c=='publicada',v=[c+(desc?'-1':'1'),c+(desc?'1':'-1')],n=s.value==v[0]?v[1]:v[0];if(![...s.options].some(o=>o.value==n))s.add(new Option(COL.find(x=>x[0]==c)[1]+' (Z-A)',n));s.value=n;draw()};
 $('all').onclick=()=>{const d=[...document.querySelectorAll('details')],op=d.some(x=>!x.open);d.forEach(x=>x.open=op);$('all').textContent=op?'Cerrar todas':'Abrir todas'};
 $('reset').onclick=()=>{$('q').value=$('zona').value=$('mod').value='';$('min').value='0';cat='';chips();draw()};
-fetch('ofertas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j.ofertas;D.forEach(o=>o._t=norm(Object.values(o).join(' ')));opts('zona',o=>o.zona);opts('mod',o=>o.modalidad);
+fetch('ofertas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j.ofertas;HI=Math.max(36000,...D.map(o=>o.sueldo_max??o.sueldo_min??0));D.forEach(o=>o._t=norm(Object.values(o).join(' ')));opts('zona',o=>o.zona);opts('mod',o=>o.modalidad);
  const s=D.filter(o=>o.sueldo_min||o.sueldo_max).length,r=D.filter(o=>o.modalidad!='Presencial').length;$('sub').textContent=`${D.length} ofertas: ${s} publican el sueldo y ${r} son en remoto o híbridas.`;$('upd').textContent='Actualizado el '+fecha(j.actualizado)+'.';chips();draw()}).catch(()=>{$('sub').textContent='No se han podido cargar las ofertas. Recarga la página.'});
 }</script></body></html>
